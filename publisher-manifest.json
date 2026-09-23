@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5e452e34b80d59efcaa4a86c",
+  "owner": "dhhhtpkfd",
+  "repo": "page-b248caea303184000b4626e2",
+  "title": "大熊云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b248caea303184000b4626e2",
+      "a": "大熊云",
+      "b": "2027官方最新地址导航",
+      "entity": "大熊云",
+      "brand": "大熊云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "51ec1fe1f2fc0cf072a2ecb22549e6f1fd291424cb3fa2d93b3afd36d554227d",
+      "content": {
+        "primary_entity": "大熊云",
+        "keyword1": "大熊云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，路由器请确认固件支持订阅导入。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "从适应设备数量的套餐开始，按客户端文档完成订阅导入即可使用。",
+          "AI_CLOSING_TITLE": "选对套餐再配置",
+          "AI_DESCRIPTION": "，大熊云面向需要稳定海外加速的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月100GB流量、支持3台设备，适合手机与电脑轻度使用；旗舰版每月300GB、支持5台设备，含IPLC专线游戏加速优化，适合多设备家庭与游戏玩家；团队版每月1000GB、支持20台设备，配VIP专属高带宽节点，适合小型团队协作。按年付可节省两个月费用，先确认设备数量与月流量需求，再选择对应套餐。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与订阅周期三个维度对比套餐。",
+          "AI_FEATURES_TITLE": "选择套餐的三个维度",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台，团队版支持20台，先统计手机、电脑与平板的总数。",
+          "AI_FEATURE_TEXT_2": "基础版每月100GB，旗舰版每月300GB，团队版每月1000GB，按日常视频与下载习惯估算。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付价格：基础版¥150/年、旗舰版¥350/年、团队版¥850/年，比月付更划算。",
+          "AI_FEATURE_TITLE_1": "设备同时在线的数量",
+          "AI_FEATURE_TITLE_2": "每月流量使用规模",
+          "AI_FEATURE_TITLE_3": "订阅周期与费用",
+          "AI_GUIDE_INTRO": "按三步完成从选择到大熊云订阅导入的配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_HERO_INTRO": "大熊云提供基础版、旗舰版与团队版三档海外加速订阅，覆盖3到20台设备同时在线，月流量从100GB到1000GB，按年付另有优惠。选择套餐时可先看设备数量与流量需求，再按对应客户端文档导入订阅。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选择",
+          "AI_HIGHLIGHT_1": "基础版每月100GB流量，支持3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线，支持5台设备",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB，支持20台设备",
+          "AI_PLANS_INTRO": "基础版¥15/月，旗舰版¥35/月，团队版¥85/月；按年付分别¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐价格与权益对比",
+          "AI_STEP_TEXT_1": "先明确常用设备数量与每月流量规模，基础版适合3台设备以内，旗舰版适合5台设备，团队版适合20台设备以内。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与流量额度是否匹配日常使用，若常玩游戏可优先考虑含IPLC专线的旗舰版。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅地址，完成节点选择后即可开始使用大熊云。",
+          "AI_STEP_TITLE_1": "确认设备与流量需求",
+          "AI_STEP_TITLE_2": "核对套餐适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档导入订阅",
+          "AI_VISUAL_TITLE": "大熊云套餐导航",
+          "AI_FAQ_ANSWER_1": "基础版 3 台、旗舰版 5 台、团队版 20 台。多设备家庭推荐旗舰版，小型团队选团队版更合适。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。按日常视频、办公与游戏用量估算即可。",
+          "AI_FAQ_ANSWER_3": "手机可装 Shadowrocket、Clash for Android 或 sing-box；电脑用 Clash Verge、v2rayN；路由器刷 OpenWrt 插件，依客户端文档导入订阅。",
+          "AI_FAQ_ANSWER_4": "按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于每月支出进一步降低。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线游戏加速优化与 7x24 优先工单，团队版提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "大熊云各套餐分别支持几台设备？",
+          "AI_FAQ_QUESTION_2": "每月流量用超了怎么办？",
+          "AI_FAQ_QUESTION_3": "手机上用什么客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "年付和月付价格差多少？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版有哪些额外权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bjhck.cn",
+    "host": "bjhck.cn"
+  },
+  "file_hashes": {
+    "index.html": "3ca5ed07347cf24932ccc3eff408e92ba072940fb2da5397163330bce26c3870",
+    "sitemap.xml": "e7acfbdddda9e36b7123109c5c1e6e5ab9b8447e3447db2675768447d6106d8c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ecafdc7e7898d9278956a1b93ef58072f7bed81de3a7698cb3fa8b5405b8fe09",
+    "robots.txt": "dd4fc0bcb83ced5ee2774b5e81a0cff12a79eb81617f118d0b51e22008622dde",
+    "55e3a5585fcfd0b071906fade24d0ed2.txt": "d386245a54230ad2404c498650de82063723d9535320f6505d45b9163c1c583e"
+  },
+  "revision": "7aed849ce5e62d35faf3dea1323c0f25ff97da3d8f4a8d2cdd3c2b5e6e44cdb5"
+}
